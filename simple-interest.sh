@@ -6,7 +6,7 @@
 
    # Author: Upkar Lidder (IBM)
    # Additional Authors:
-   # <your GitHub username>
+   # OD-EmilyEBotto
 
    # Input:
    # p, principal amount
